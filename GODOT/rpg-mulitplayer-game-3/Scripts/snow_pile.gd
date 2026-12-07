@@ -8,6 +8,8 @@ signal cleared(tokens_awarded: int)
 @export_range(0.0, 600.0, 0.1, "or_greater") var regrow_delay: float = 30.0
 @export_range(1, 20, 1, "or_greater") var clicks_to_clear: int = 3
 @export_range(1, 100, 1, "or_greater") var tokens_per_clear: int = 1
+@export_range(1, 100, 1, "or_greater") var snow_per_clear: int = 1
+
 @export var start_ready: bool = false
 
 @onready var snow_visual: Node3D = $SnowVisual
@@ -38,6 +40,8 @@ func clear_snow() -> bool:
 	if not is_ready_to_clear():
 		return false
 	_clicks_remaining -= 1
+	var snow_reward = maxi(1,snow_per_clear)
+	SnowballManager.add_snow(snow_reward)
 	if _clicks_remaining > 0:
 		_update_visual()
 		return true
@@ -47,6 +51,7 @@ func clear_snow() -> bool:
 	_update_visual()
 	var reward := maxi(1, tokens_per_clear)
 	TokenManager.add_tokens(reward)
+	
 	cleared.emit(reward)
 	return true
 

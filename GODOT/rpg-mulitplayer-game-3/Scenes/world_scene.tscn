@@ -23,7 +23,7 @@
 [ext_resource type="PackedScene" uid="uid://dws28ijss8eyh" path="res://Assets/BuildingParts/Building_Addon_Banner_Pink.tscn" id="21_yt7c5"]
 [ext_resource type="Material" uid="uid://blo3saqg14cev" path="res://Assets/snow.tres" id="22_7d13l"]
 [ext_resource type="PackedScene" uid="uid://cq00ipn1po30o" path="res://Assets/BuildingParts/Street_ChristmasLights.tscn" id="23_dod1m"]
-[ext_resource type="PackedScene" path="res://Scenes/snow_pile.tscn" id="25_kbi8e"]
+[ext_resource type="PackedScene" uid="uid://docq4f2tjkh0m" path="res://Scenes/snow_pile.tscn" id="25_kbi8e"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_3ffgu"]
 
@@ -83,501 +83,507 @@ quote = "Dziś jest równie dobre na zrobienie czegoś wielkiego"
 author = "Gahlammon"
 metadata/_custom_type_script = "uid://ctq5nvqfcbcvp"
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_tgfwc"]
+[sub_resource type="Resource" id="Resource_cvnsp"]
+script = ExtResource("6_wytah")
+quote = "prawdziwy programista wiesza się zawsze wraz ze swoim programem"
+author = "Michał Szychowiak"
+metadata/_custom_type_script = "uid://ctq5nvqfcbcvp"
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_0ql52"]
 viewport_path = NodePath("Screen/BallerGame")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rjkg4"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kbi8e"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_tgfwc")
+albedo_texture = SubResource("ViewportTexture_0ql52")
 emission_enabled = true
 emission_energy_multiplier = 1.2
-emission_texture = SubResource("ViewportTexture_tgfwc")
+emission_texture = SubResource("ViewportTexture_0ql52")
 
-[sub_resource type="QuadMesh" id="QuadMesh_ivfjp"]
+[sub_resource type="QuadMesh" id="QuadMesh_tgfwc"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_rjkg4")
+material = SubResource("StandardMaterial3D_kbi8e")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_mp1t7"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_rjkg4"]
 viewport_path = NodePath("Screen/BallerGame")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7rv7f"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ivfjp"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_mp1t7")
+albedo_texture = SubResource("ViewportTexture_rjkg4")
 emission_enabled = true
 emission_energy_multiplier = 1.2
-emission_texture = SubResource("ViewportTexture_mp1t7")
+emission_texture = SubResource("ViewportTexture_rjkg4")
 
-[sub_resource type="QuadMesh" id="QuadMesh_vbde3"]
+[sub_resource type="QuadMesh" id="QuadMesh_mp1t7"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_7rv7f")
+material = SubResource("StandardMaterial3D_ivfjp")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_ts8ld"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_7rv7f"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mpsdb"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vbde3"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_ts8ld")
+albedo_texture = SubResource("ViewportTexture_7rv7f")
 emission_enabled = true
 emission_energy_multiplier = 1.2
-emission_texture = SubResource("ViewportTexture_ts8ld")
+emission_texture = SubResource("ViewportTexture_7rv7f")
 
-[sub_resource type="QuadMesh" id="QuadMesh_7jvnk"]
+[sub_resource type="QuadMesh" id="QuadMesh_ts8ld"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_mpsdb")
+material = SubResource("StandardMaterial3D_vbde3")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_pftod"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_mpsdb"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cedgx"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7jvnk"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_pftod")
+albedo_texture = SubResource("ViewportTexture_mpsdb")
 emission_enabled = true
 emission_energy_multiplier = 1.2
-emission_texture = SubResource("ViewportTexture_pftod")
+emission_texture = SubResource("ViewportTexture_mpsdb")
 
-[sub_resource type="QuadMesh" id="QuadMesh_4ewx1"]
+[sub_resource type="QuadMesh" id="QuadMesh_pftod"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_cedgx")
+material = SubResource("StandardMaterial3D_7jvnk")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_kgbwo"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_cedgx"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pjg2s"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4ewx1"]
 resource_local_to_scene = true
 albedo_texture = ExtResource("5_wytah")
-emission_texture = SubResource("ViewportTexture_kgbwo")
+emission_texture = SubResource("ViewportTexture_cedgx")
 
-[sub_resource type="QuadMesh" id="QuadMesh_s4684"]
+[sub_resource type="QuadMesh" id="QuadMesh_kgbwo"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_pjg2s")
+material = SubResource("StandardMaterial3D_4ewx1")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_pso8a"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_pjg2s"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dutb3"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s4684"]
 resource_local_to_scene = true
 albedo_texture = ExtResource("5_wytah")
-emission_texture = SubResource("ViewportTexture_pso8a")
+emission_texture = SubResource("ViewportTexture_pjg2s")
 
-[sub_resource type="QuadMesh" id="QuadMesh_q64b4"]
+[sub_resource type="QuadMesh" id="QuadMesh_pso8a"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_dutb3")
+material = SubResource("StandardMaterial3D_s4684")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_fkq0u"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_dutb3"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_td51q"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_q64b4"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_fkq0u")
+albedo_texture = SubResource("ViewportTexture_dutb3")
 emission_enabled = true
-emission_texture = SubResource("ViewportTexture_fkq0u")
+emission_texture = SubResource("ViewportTexture_dutb3")
 
-[sub_resource type="QuadMesh" id="QuadMesh_brx7m"]
+[sub_resource type="QuadMesh" id="QuadMesh_fkq0u"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_td51q")
+material = SubResource("StandardMaterial3D_q64b4")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_q0red"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_td51q"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_x5nqq"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_brx7m"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_q0red")
+albedo_texture = SubResource("ViewportTexture_td51q")
 emission_enabled = true
-emission_texture = SubResource("ViewportTexture_q0red")
+emission_texture = SubResource("ViewportTexture_td51q")
 
-[sub_resource type="QuadMesh" id="QuadMesh_jtwb4"]
+[sub_resource type="QuadMesh" id="QuadMesh_q0red"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_x5nqq")
+material = SubResource("StandardMaterial3D_brx7m")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_bsrxy"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_x5nqq"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_t6ch5"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jtwb4"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_bsrxy")
+albedo_texture = SubResource("ViewportTexture_x5nqq")
 emission_enabled = true
-emission_texture = SubResource("ViewportTexture_bsrxy")
+emission_texture = SubResource("ViewportTexture_x5nqq")
 
-[sub_resource type="QuadMesh" id="QuadMesh_54tvb"]
+[sub_resource type="QuadMesh" id="QuadMesh_bsrxy"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_t6ch5")
+material = SubResource("StandardMaterial3D_jtwb4")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_3gqpn"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_t6ch5"]
 viewport_path = NodePath("Screen/BallerGame")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mpexk"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_54tvb"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_3gqpn")
+albedo_texture = SubResource("ViewportTexture_t6ch5")
 emission_enabled = true
 emission_energy_multiplier = 1.2
-emission_texture = SubResource("ViewportTexture_3gqpn")
+emission_texture = SubResource("ViewportTexture_t6ch5")
 
-[sub_resource type="QuadMesh" id="QuadMesh_s4bc8"]
+[sub_resource type="QuadMesh" id="QuadMesh_3gqpn"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_mpexk")
+material = SubResource("StandardMaterial3D_54tvb")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_yggnt"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_mpexk"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_13ih1"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s4bc8"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_yggnt")
+albedo_texture = SubResource("ViewportTexture_mpexk")
 emission_enabled = true
 emission_energy_multiplier = 1.2
-emission_texture = SubResource("ViewportTexture_yggnt")
+emission_texture = SubResource("ViewportTexture_mpexk")
 
-[sub_resource type="QuadMesh" id="QuadMesh_f7u8k"]
+[sub_resource type="QuadMesh" id="QuadMesh_yggnt"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_13ih1")
+material = SubResource("StandardMaterial3D_s4bc8")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_u0ixf"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_13ih1"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e8d2t"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f7u8k"]
 resource_local_to_scene = true
 albedo_texture = ExtResource("5_wytah")
-emission_texture = SubResource("ViewportTexture_u0ixf")
+emission_texture = SubResource("ViewportTexture_13ih1")
 
-[sub_resource type="QuadMesh" id="QuadMesh_oisnc"]
+[sub_resource type="QuadMesh" id="QuadMesh_u0ixf"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_e8d2t")
+material = SubResource("StandardMaterial3D_f7u8k")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_vu5jx"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_e8d2t"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_n251r"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oisnc"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_vu5jx")
+albedo_texture = SubResource("ViewportTexture_e8d2t")
 emission_enabled = true
-emission_texture = SubResource("ViewportTexture_vu5jx")
+emission_texture = SubResource("ViewportTexture_e8d2t")
 
-[sub_resource type="QuadMesh" id="QuadMesh_bmr5r"]
+[sub_resource type="QuadMesh" id="QuadMesh_vu5jx"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_n251r")
+material = SubResource("StandardMaterial3D_oisnc")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_n86te"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_n251r"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_31su4"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bmr5r"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_n86te")
+albedo_texture = SubResource("ViewportTexture_n251r")
 emission_enabled = true
-emission_texture = SubResource("ViewportTexture_n86te")
+emission_texture = SubResource("ViewportTexture_n251r")
 
-[sub_resource type="QuadMesh" id="QuadMesh_hcbd2"]
+[sub_resource type="QuadMesh" id="QuadMesh_n86te"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_31su4")
+material = SubResource("StandardMaterial3D_bmr5r")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_qplnv"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_31su4"]
 viewport_path = NodePath("Screen/BallerGame")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xcl7f"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hcbd2"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_qplnv")
+albedo_texture = SubResource("ViewportTexture_31su4")
 emission_enabled = true
 emission_energy_multiplier = 1.2
-emission_texture = SubResource("ViewportTexture_qplnv")
+emission_texture = SubResource("ViewportTexture_31su4")
 
-[sub_resource type="QuadMesh" id="QuadMesh_5wh08"]
+[sub_resource type="QuadMesh" id="QuadMesh_qplnv"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_xcl7f")
+material = SubResource("StandardMaterial3D_hcbd2")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_053iy"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_xcl7f"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hd0gd"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5wh08"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_053iy")
+albedo_texture = SubResource("ViewportTexture_xcl7f")
 emission_enabled = true
 emission_energy_multiplier = 1.2
-emission_texture = SubResource("ViewportTexture_053iy")
+emission_texture = SubResource("ViewportTexture_xcl7f")
 
-[sub_resource type="QuadMesh" id="QuadMesh_345bg"]
+[sub_resource type="QuadMesh" id="QuadMesh_053iy"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_hd0gd")
+material = SubResource("StandardMaterial3D_5wh08")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_vbshr"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_hd0gd"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oeup0"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_345bg"]
 resource_local_to_scene = true
 albedo_texture = ExtResource("5_wytah")
-emission_texture = SubResource("ViewportTexture_vbshr")
+emission_texture = SubResource("ViewportTexture_hd0gd")
 
-[sub_resource type="QuadMesh" id="QuadMesh_8hfcl"]
+[sub_resource type="QuadMesh" id="QuadMesh_vbshr"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_oeup0")
+material = SubResource("StandardMaterial3D_345bg")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_qn0u3"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_oeup0"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e1ndj"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8hfcl"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_qn0u3")
+albedo_texture = SubResource("ViewportTexture_oeup0")
 emission_enabled = true
-emission_texture = SubResource("ViewportTexture_qn0u3")
+emission_texture = SubResource("ViewportTexture_oeup0")
 
-[sub_resource type="QuadMesh" id="QuadMesh_fn5yx"]
+[sub_resource type="QuadMesh" id="QuadMesh_qn0u3"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_e1ndj")
+material = SubResource("StandardMaterial3D_8hfcl")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_u43my"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_e1ndj"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pnrl5"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fn5yx"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_u43my")
+albedo_texture = SubResource("ViewportTexture_e1ndj")
 emission_enabled = true
-emission_texture = SubResource("ViewportTexture_u43my")
+emission_texture = SubResource("ViewportTexture_e1ndj")
 
-[sub_resource type="QuadMesh" id="QuadMesh_a7slb"]
+[sub_resource type="QuadMesh" id="QuadMesh_u43my"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_pnrl5")
+material = SubResource("StandardMaterial3D_fn5yx")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_rru2r"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_pnrl5"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wx731"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a7slb"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_rru2r")
+albedo_texture = SubResource("ViewportTexture_pnrl5")
 emission_enabled = true
-emission_texture = SubResource("ViewportTexture_rru2r")
+emission_texture = SubResource("ViewportTexture_pnrl5")
 
-[sub_resource type="QuadMesh" id="QuadMesh_gd3yk"]
+[sub_resource type="QuadMesh" id="QuadMesh_rru2r"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_wx731")
+material = SubResource("StandardMaterial3D_a7slb")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_5xue8"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_wx731"]
 viewport_path = NodePath("Screen/BallerGame")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f5gkj"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gd3yk"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_5xue8")
+albedo_texture = SubResource("ViewportTexture_wx731")
 emission_enabled = true
 emission_energy_multiplier = 1.2
-emission_texture = SubResource("ViewportTexture_5xue8")
+emission_texture = SubResource("ViewportTexture_wx731")
 
-[sub_resource type="QuadMesh" id="QuadMesh_klbjk"]
+[sub_resource type="QuadMesh" id="QuadMesh_5xue8"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_f5gkj")
+material = SubResource("StandardMaterial3D_gd3yk")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_ut8lf"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_f5gkj"]
 viewport_path = NodePath("Screen/BallerGame")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_di1uk"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_klbjk"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_ut8lf")
+albedo_texture = SubResource("ViewportTexture_f5gkj")
 emission_enabled = true
 emission_energy_multiplier = 1.2
-emission_texture = SubResource("ViewportTexture_ut8lf")
+emission_texture = SubResource("ViewportTexture_f5gkj")
 
-[sub_resource type="QuadMesh" id="QuadMesh_a25nc"]
+[sub_resource type="QuadMesh" id="QuadMesh_ut8lf"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_di1uk")
+material = SubResource("StandardMaterial3D_klbjk")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_gwdoc"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_di1uk"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jn7fk"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a25nc"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_gwdoc")
+albedo_texture = SubResource("ViewportTexture_di1uk")
 emission_enabled = true
 emission_energy_multiplier = 1.2
-emission_texture = SubResource("ViewportTexture_gwdoc")
+emission_texture = SubResource("ViewportTexture_di1uk")
 
-[sub_resource type="QuadMesh" id="QuadMesh_10t5n"]
+[sub_resource type="QuadMesh" id="QuadMesh_gwdoc"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_jn7fk")
+material = SubResource("StandardMaterial3D_a25nc")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_voymd"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_jn7fk"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3tk75"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_10t5n"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_voymd")
+albedo_texture = SubResource("ViewportTexture_jn7fk")
 emission_enabled = true
 emission_energy_multiplier = 1.2
-emission_texture = SubResource("ViewportTexture_voymd")
+emission_texture = SubResource("ViewportTexture_jn7fk")
 
-[sub_resource type="QuadMesh" id="QuadMesh_shlrg"]
+[sub_resource type="QuadMesh" id="QuadMesh_voymd"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_3tk75")
+material = SubResource("StandardMaterial3D_10t5n")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_n7w6k"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_3tk75"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nkfop"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_shlrg"]
 resource_local_to_scene = true
 albedo_texture = ExtResource("5_wytah")
-emission_texture = SubResource("ViewportTexture_n7w6k")
+emission_texture = SubResource("ViewportTexture_3tk75")
 
-[sub_resource type="QuadMesh" id="QuadMesh_a5yxq"]
+[sub_resource type="QuadMesh" id="QuadMesh_n7w6k"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_nkfop")
+material = SubResource("StandardMaterial3D_shlrg")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_033n4"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_nkfop"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i4q18"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a5yxq"]
 resource_local_to_scene = true
 albedo_texture = ExtResource("5_wytah")
-emission_texture = SubResource("ViewportTexture_033n4")
+emission_texture = SubResource("ViewportTexture_nkfop")
 
-[sub_resource type="QuadMesh" id="QuadMesh_oos0q"]
+[sub_resource type="QuadMesh" id="QuadMesh_033n4"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_i4q18")
+material = SubResource("StandardMaterial3D_a5yxq")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_rujvm"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_i4q18"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7h8b3"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oos0q"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_rujvm")
+albedo_texture = SubResource("ViewportTexture_i4q18")
 emission_enabled = true
-emission_texture = SubResource("ViewportTexture_rujvm")
+emission_texture = SubResource("ViewportTexture_i4q18")
 
-[sub_resource type="QuadMesh" id="QuadMesh_12b7i"]
+[sub_resource type="QuadMesh" id="QuadMesh_rujvm"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_7h8b3")
+material = SubResource("StandardMaterial3D_oos0q")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_wxpa3"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_7h8b3"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i4s8y"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_12b7i"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_wxpa3")
+albedo_texture = SubResource("ViewportTexture_7h8b3")
 emission_enabled = true
-emission_texture = SubResource("ViewportTexture_wxpa3")
+emission_texture = SubResource("ViewportTexture_7h8b3")
 
-[sub_resource type="QuadMesh" id="QuadMesh_hsin2"]
+[sub_resource type="QuadMesh" id="QuadMesh_wxpa3"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_i4s8y")
+material = SubResource("StandardMaterial3D_12b7i")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_c887a"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_i4s8y"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_65ivn"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hsin2"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_c887a")
+albedo_texture = SubResource("ViewportTexture_i4s8y")
 emission_enabled = true
-emission_texture = SubResource("ViewportTexture_c887a")
+emission_texture = SubResource("ViewportTexture_i4s8y")
 
-[sub_resource type="QuadMesh" id="QuadMesh_sbavx"]
+[sub_resource type="QuadMesh" id="QuadMesh_c887a"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_65ivn")
+material = SubResource("StandardMaterial3D_hsin2")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_fpuch"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_65ivn"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cncnw"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sbavx"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_fpuch")
+albedo_texture = SubResource("ViewportTexture_65ivn")
 emission_enabled = true
-emission_texture = SubResource("ViewportTexture_fpuch")
+emission_texture = SubResource("ViewportTexture_65ivn")
 
-[sub_resource type="QuadMesh" id="QuadMesh_uihpd"]
+[sub_resource type="QuadMesh" id="QuadMesh_fpuch"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_cncnw")
+material = SubResource("StandardMaterial3D_sbavx")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_5b287"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_cncnw"]
 viewport_path = NodePath("Screen/BallerGame")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xobgp"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uihpd"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_5b287")
+albedo_texture = SubResource("ViewportTexture_cncnw")
 emission_enabled = true
 emission_energy_multiplier = 1.2
-emission_texture = SubResource("ViewportTexture_5b287")
+emission_texture = SubResource("ViewportTexture_cncnw")
 
-[sub_resource type="QuadMesh" id="QuadMesh_2fybh"]
+[sub_resource type="QuadMesh" id="QuadMesh_5b287"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_xobgp")
+material = SubResource("StandardMaterial3D_uihpd")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_32var"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_xobgp"]
 viewport_path = NodePath("Screen/BallerGame")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ta7ot"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2fybh"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_32var")
+albedo_texture = SubResource("ViewportTexture_xobgp")
 emission_enabled = true
 emission_energy_multiplier = 1.2
-emission_texture = SubResource("ViewportTexture_32var")
+emission_texture = SubResource("ViewportTexture_xobgp")
 
-[sub_resource type="QuadMesh" id="QuadMesh_34sy4"]
+[sub_resource type="QuadMesh" id="QuadMesh_32var"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_ta7ot")
+material = SubResource("StandardMaterial3D_2fybh")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_evsc3"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_ta7ot"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_alcuh"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_34sy4"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_evsc3")
+albedo_texture = SubResource("ViewportTexture_ta7ot")
 emission_enabled = true
 emission_energy_multiplier = 1.2
-emission_texture = SubResource("ViewportTexture_evsc3")
+emission_texture = SubResource("ViewportTexture_ta7ot")
 
-[sub_resource type="QuadMesh" id="QuadMesh_24x2g"]
+[sub_resource type="QuadMesh" id="QuadMesh_evsc3"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_alcuh")
+material = SubResource("StandardMaterial3D_34sy4")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_q4tlo"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_alcuh"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_53gwm"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_24x2g"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_q4tlo")
+albedo_texture = SubResource("ViewportTexture_alcuh")
 emission_enabled = true
 emission_energy_multiplier = 1.2
-emission_texture = SubResource("ViewportTexture_q4tlo")
+emission_texture = SubResource("ViewportTexture_alcuh")
 
-[sub_resource type="QuadMesh" id="QuadMesh_r08k0"]
+[sub_resource type="QuadMesh" id="QuadMesh_q4tlo"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_53gwm")
+material = SubResource("StandardMaterial3D_24x2g")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_b43h2"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_53gwm"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4vjk7"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r08k0"]
 resource_local_to_scene = true
 albedo_texture = ExtResource("5_wytah")
-emission_texture = SubResource("ViewportTexture_b43h2")
+emission_texture = SubResource("ViewportTexture_53gwm")
 
-[sub_resource type="QuadMesh" id="QuadMesh_y3a7q"]
+[sub_resource type="QuadMesh" id="QuadMesh_b43h2"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_4vjk7")
+material = SubResource("StandardMaterial3D_r08k0")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_yv0ww"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_4vjk7"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qyafe"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_y3a7q"]
 resource_local_to_scene = true
 albedo_texture = ExtResource("5_wytah")
-emission_texture = SubResource("ViewportTexture_yv0ww")
+emission_texture = SubResource("ViewportTexture_4vjk7")
 
-[sub_resource type="QuadMesh" id="QuadMesh_rrxvl"]
+[sub_resource type="QuadMesh" id="QuadMesh_yv0ww"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_qyafe")
+material = SubResource("StandardMaterial3D_y3a7q")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_2t1um"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_qyafe"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_y08vt"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rrxvl"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_2t1um")
+albedo_texture = SubResource("ViewportTexture_qyafe")
 emission_enabled = true
-emission_texture = SubResource("ViewportTexture_2t1um")
+emission_texture = SubResource("ViewportTexture_qyafe")
 
-[sub_resource type="QuadMesh" id="QuadMesh_3k6t7"]
+[sub_resource type="QuadMesh" id="QuadMesh_2t1um"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_y08vt")
+material = SubResource("StandardMaterial3D_rrxvl")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_4cq0a"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_y08vt"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_use7p"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3k6t7"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_4cq0a")
+albedo_texture = SubResource("ViewportTexture_y08vt")
 emission_enabled = true
-emission_texture = SubResource("ViewportTexture_4cq0a")
+emission_texture = SubResource("ViewportTexture_y08vt")
 
-[sub_resource type="QuadMesh" id="QuadMesh_slqnt"]
+[sub_resource type="QuadMesh" id="QuadMesh_4cq0a"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_use7p")
+material = SubResource("StandardMaterial3D_3k6t7")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_bwfy0"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_use7p"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i4nwv"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_slqnt"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_bwfy0")
+albedo_texture = SubResource("ViewportTexture_use7p")
 emission_enabled = true
-emission_texture = SubResource("ViewportTexture_bwfy0")
+emission_texture = SubResource("ViewportTexture_use7p")
 
-[sub_resource type="QuadMesh" id="QuadMesh_dlfae"]
+[sub_resource type="QuadMesh" id="QuadMesh_bwfy0"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_i4nwv")
+material = SubResource("StandardMaterial3D_slqnt")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_x46nr"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_i4nwv"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jeril"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dlfae"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_x46nr")
+albedo_texture = SubResource("ViewportTexture_i4nwv")
 emission_enabled = true
-emission_texture = SubResource("ViewportTexture_x46nr")
+emission_texture = SubResource("ViewportTexture_i4nwv")
 
-[sub_resource type="QuadMesh" id="QuadMesh_37c3x"]
+[sub_resource type="QuadMesh" id="QuadMesh_x46nr"]
 resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_jeril")
+material = SubResource("StandardMaterial3D_dlfae")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_e886d"]
 size = Vector3(18, 1, 18)
@@ -1048,7 +1054,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("5_hlxrk")
-quotesData = Array[ExtResource("6_wytah")]([SubResource("Resource_wytah"), SubResource("Resource_b102q"), SubResource("Resource_06ef1"), SubResource("Resource_dpbhl"), SubResource("Resource_n2p7l"), SubResource("Resource_yt7c5")])
+quotesData = Array[ExtResource("6_wytah")]([SubResource("Resource_wytah"), SubResource("Resource_b102q"), SubResource("Resource_06ef1"), SubResource("Resource_dpbhl"), SubResource("Resource_n2p7l"), SubResource("Resource_yt7c5"), SubResource("Resource_cvnsp")])
 quoteLabel = NodePath("QuoteLabel")
 authorLabel = NodePath("RichTextLabel")
 pressKeyToContinueLabel = NodePath("QuoteLabel2")
@@ -1116,7 +1122,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 1, -3)
 arcadeSubviewport = NodePath("Screen/BallerGame")
 
 [node name="Screen" parent="ArcadeMachines/BallerArcade" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_ivfjp")
+mesh = SubResource("QuadMesh_tgfwc")
 
 [node name="BallerGame" parent="ArcadeMachines/BallerArcade/Screen" index="0" unique_id=1868850384 instance=ExtResource("4_5qidj")]
 
@@ -1125,7 +1131,7 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2, 1
 arcadeSubviewport = NodePath("Screen/BallerGame")
 
 [node name="Screen" parent="ArcadeMachines/BallerArcade2" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_vbde3")
+mesh = SubResource("QuadMesh_mp1t7")
 
 [node name="BallerGame" parent="ArcadeMachines/BallerArcade2/Screen" index="0" unique_id=14356685 instance=ExtResource("4_5qidj")]
 
@@ -1137,7 +1143,7 @@ gameLink = "https://store.steampowered.com/app/4765130/Bullet_Waste_The_Wastewal
 text = "Bulech"
 
 [node name="Screen" parent="ArcadeMachines/BluechArcade" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_7jvnk")
+mesh = SubResource("QuadMesh_ts8ld")
 
 [node name="BluechArcade2" parent="ArcadeMachines" unique_id=1043869423 instance=ExtResource("3_ugu88")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 1, 1, -5)
@@ -1147,7 +1153,7 @@ gameLink = "https://store.steampowered.com/app/4765130/Bullet_Waste_The_Wastewal
 text = "Bulech"
 
 [node name="Screen" parent="ArcadeMachines/BluechArcade2" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_4ewx1")
+mesh = SubResource("QuadMesh_pftod")
 
 [node name="PayoutArcade" parent="ArcadeMachines" unique_id=1085666715 instance=ExtResource("3_ugu88")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -3)
@@ -1157,7 +1163,7 @@ gameLink = "https://store.steampowered.com/app/3551680/Payout_Shop_Simulator/"
 text = "Payout"
 
 [node name="Screen" parent="ArcadeMachines/PayoutArcade" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_s4684")
+mesh = SubResource("QuadMesh_kgbwo")
 
 [node name="PayoutArcade2" parent="ArcadeMachines" unique_id=1046765316 instance=ExtResource("3_ugu88")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 1, -5)
@@ -1167,7 +1173,7 @@ gameLink = "https://store.steampowered.com/app/3551680/Payout_Shop_Simulator/"
 text = "Payout"
 
 [node name="Screen" parent="ArcadeMachines/PayoutArcade2" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_q64b4")
+mesh = SubResource("QuadMesh_pso8a")
 
 [node name="KiteSliderArcade" parent="ArcadeMachines" unique_id=1065503730 instance=ExtResource("3_ugu88")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, -3)
@@ -1176,7 +1182,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, -3)
 text = "Kite Slider"
 
 [node name="Screen" parent="ArcadeMachines/KiteSliderArcade" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_brx7m")
+mesh = SubResource("QuadMesh_fkq0u")
 
 [node name="KiteSliderArcade2" parent="ArcadeMachines" unique_id=28727367 instance=ExtResource("3_ugu88")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -1, 1, -5)
@@ -1185,23 +1191,24 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -1, 
 text = "Kite Slider"
 
 [node name="Screen" parent="ArcadeMachines/KiteSliderArcade2" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_jtwb4")
+mesh = SubResource("QuadMesh_q0red")
 
 [node name="GTA67Arcade" parent="ArcadeMachines" unique_id=1122663069 instance=ExtResource("3_ugu88")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 1, -3)
+gameLink = "https://www.youtube.com/watch?v=DLzxrzFCyOs"
 
 [node name="Label3D" parent="ArcadeMachines/GTA67Arcade/Box" parent_id_path=PackedInt32Array(1122663069, 1591399288) index="2" unique_id=1377765148]
 text = "GTA 6.7"
 
 [node name="Screen" parent="ArcadeMachines/GTA67Arcade" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_54tvb")
+mesh = SubResource("QuadMesh_bsrxy")
 
 [node name="BallerArcade7" parent="ArcadeMachines" unique_id=1297011651 node_paths=PackedStringArray("arcadeSubviewport") instance=ExtResource("3_ugu88")]
 transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, -9.414213, 1, 0.41421318)
 arcadeSubviewport = NodePath("Screen/BallerGame")
 
 [node name="Screen" parent="ArcadeMachines/BallerArcade7" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_s4bc8")
+mesh = SubResource("QuadMesh_3gqpn")
 
 [node name="BallerGame" parent="ArcadeMachines/BallerArcade7/Screen" index="0" unique_id=1904384080 instance=ExtResource("4_5qidj")]
 
@@ -1213,7 +1220,7 @@ gameLink = "https://store.steampowered.com/app/4765130/Bullet_Waste_The_Wastewal
 text = "Bulech"
 
 [node name="Screen" parent="ArcadeMachines/BluechArcade7" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_f7u8k")
+mesh = SubResource("QuadMesh_yggnt")
 
 [node name="PayoutArcade7" parent="ArcadeMachines" unique_id=1951134226 instance=ExtResource("3_ugu88")]
 transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, -8, 1, -1)
@@ -1223,7 +1230,7 @@ gameLink = "https://store.steampowered.com/app/3551680/Payout_Shop_Simulator/"
 text = "Payout"
 
 [node name="Screen" parent="ArcadeMachines/PayoutArcade7" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_oisnc")
+mesh = SubResource("QuadMesh_u0ixf")
 
 [node name="KiteSliderArcade7" parent="ArcadeMachines" unique_id=2134371296 instance=ExtResource("3_ugu88")]
 transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, -7.2928934, 1, -1.7071066)
@@ -1232,23 +1239,24 @@ transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70
 text = "Kite Slider"
 
 [node name="Screen" parent="ArcadeMachines/KiteSliderArcade7" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_bmr5r")
+mesh = SubResource("QuadMesh_vu5jx")
 
 [node name="GTA67Arcade7" parent="ArcadeMachines" unique_id=978719956 instance=ExtResource("3_ugu88")]
 transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, -6.5857863, 1, -2.4142132)
+gameLink = "https://www.youtube.com/watch?v=DLzxrzFCyOs"
 
 [node name="Label3D" parent="ArcadeMachines/GTA67Arcade7/Box" parent_id_path=PackedInt32Array(978719956, 1591399288) index="2" unique_id=1377765148]
 text = "GTA 6.7"
 
 [node name="Screen" parent="ArcadeMachines/GTA67Arcade7" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_hcbd2")
+mesh = SubResource("QuadMesh_n86te")
 
 [node name="BallerArcade8" parent="ArcadeMachines" unique_id=1574039950 node_paths=PackedStringArray("arcadeSubviewport") instance=ExtResource("3_ugu88")]
 transform = Transform3D(0.7071067, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, 0.7071067, 6.585787, 1, -2.4142132)
 arcadeSubviewport = NodePath("Screen/BallerGame")
 
 [node name="Screen" parent="ArcadeMachines/BallerArcade8" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_5wh08")
+mesh = SubResource("QuadMesh_qplnv")
 
 [node name="BallerGame" parent="ArcadeMachines/BallerArcade8/Screen" index="0" unique_id=248605073 instance=ExtResource("4_5qidj")]
 
@@ -1260,7 +1268,7 @@ gameLink = "https://store.steampowered.com/app/4765130/Bullet_Waste_The_Wastewal
 text = "Bulech"
 
 [node name="Screen" parent="ArcadeMachines/BluechArcade8" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_345bg")
+mesh = SubResource("QuadMesh_053iy")
 
 [node name="PayoutArcade8" parent="ArcadeMachines" unique_id=2098088175 instance=ExtResource("3_ugu88")]
 transform = Transform3D(0.7071067, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, 0.7071067, 8, 1, -1)
@@ -1270,7 +1278,7 @@ gameLink = "https://store.steampowered.com/app/3551680/Payout_Shop_Simulator/"
 text = "Payout"
 
 [node name="Screen" parent="ArcadeMachines/PayoutArcade8" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_8hfcl")
+mesh = SubResource("QuadMesh_vbshr")
 
 [node name="KiteSliderArcade8" parent="ArcadeMachines" unique_id=1406161859 instance=ExtResource("3_ugu88")]
 transform = Transform3D(0.7071067, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, 0.7071067, 8.707107, 1, -0.2928934)
@@ -1279,32 +1287,34 @@ transform = Transform3D(0.7071067, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, 0.70710
 text = "Kite Slider"
 
 [node name="Screen" parent="ArcadeMachines/KiteSliderArcade8" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_fn5yx")
+mesh = SubResource("QuadMesh_qn0u3")
 
 [node name="GTA67Arcade8" parent="ArcadeMachines" unique_id=1828802799 instance=ExtResource("3_ugu88")]
 transform = Transform3D(0.7071067, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, 0.7071067, 9.414213, 1, 0.41421413)
+gameLink = "https://www.youtube.com/watch?v=DLzxrzFCyOs"
 
 [node name="Label3D" parent="ArcadeMachines/GTA67Arcade8/Box" parent_id_path=PackedInt32Array(1828802799, 1591399288) index="2" unique_id=1377765148]
 text = "GTA 6.7"
 
 [node name="Screen" parent="ArcadeMachines/GTA67Arcade8" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_a7slb")
+mesh = SubResource("QuadMesh_u43my")
 
 [node name="GTA67Arcade2" parent="ArcadeMachines" unique_id=499664465 instance=ExtResource("3_ugu88")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -2, 1, -5)
+gameLink = "https://www.youtube.com/watch?v=DLzxrzFCyOs"
 
 [node name="Label3D" parent="ArcadeMachines/GTA67Arcade2/Box" parent_id_path=PackedInt32Array(499664465, 1591399288) index="2" unique_id=1377765148]
 text = "GTA 6.7"
 
 [node name="Screen" parent="ArcadeMachines/GTA67Arcade2" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_gd3yk")
+mesh = SubResource("QuadMesh_rru2r")
 
 [node name="BallerArcade3" parent="ArcadeMachines" unique_id=90607378 node_paths=PackedStringArray("arcadeSubviewport") instance=ExtResource("3_ugu88")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.5, 1, 0)
 arcadeSubviewport = NodePath("Screen/BallerGame")
 
 [node name="Screen" parent="ArcadeMachines/BallerArcade3" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_klbjk")
+mesh = SubResource("QuadMesh_5xue8")
 
 [node name="BallerGame" parent="ArcadeMachines/BallerArcade3/Screen" index="0" unique_id=1096710023 instance=ExtResource("4_5qidj")]
 
@@ -1313,7 +1323,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.5,
 arcadeSubviewport = NodePath("Screen/BallerGame")
 
 [node name="Screen" parent="ArcadeMachines/BallerArcade4" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_a25nc")
+mesh = SubResource("QuadMesh_ut8lf")
 
 [node name="BallerGame" parent="ArcadeMachines/BallerArcade4/Screen" index="0" unique_id=1920172780 instance=ExtResource("4_5qidj")]
 
@@ -1325,7 +1335,7 @@ gameLink = "https://store.steampowered.com/app/4765130/Bullet_Waste_The_Wastewal
 text = "Bulech"
 
 [node name="Screen" parent="ArcadeMachines/BluechArcade3" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_10t5n")
+mesh = SubResource("QuadMesh_gwdoc")
 
 [node name="BluechArcade4" parent="ArcadeMachines" unique_id=1750576455 instance=ExtResource("3_ugu88")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.5, 1, 3)
@@ -1335,7 +1345,7 @@ gameLink = "https://store.steampowered.com/app/4765130/Bullet_Waste_The_Wastewal
 text = "Bulech"
 
 [node name="Screen" parent="ArcadeMachines/BluechArcade4" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_shlrg")
+mesh = SubResource("QuadMesh_voymd")
 
 [node name="PayoutArcade3" parent="ArcadeMachines" unique_id=160429950 instance=ExtResource("3_ugu88")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.5, 1, 2)
@@ -1345,7 +1355,7 @@ gameLink = "https://store.steampowered.com/app/3551680/Payout_Shop_Simulator/"
 text = "Payout"
 
 [node name="Screen" parent="ArcadeMachines/PayoutArcade3" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_a5yxq")
+mesh = SubResource("QuadMesh_n7w6k")
 
 [node name="PayoutArcade4" parent="ArcadeMachines/PayoutArcade3" unique_id=1960164595 instance=ExtResource("3_ugu88")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, -2)
@@ -1355,7 +1365,7 @@ gameLink = "https://store.steampowered.com/app/3551680/Payout_Shop_Simulator/"
 text = "Payout"
 
 [node name="Screen" parent="ArcadeMachines/PayoutArcade3/PayoutArcade4" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_oos0q")
+mesh = SubResource("QuadMesh_033n4")
 
 [node name="KiteSliderArcade3" parent="ArcadeMachines" unique_id=2143325894 instance=ExtResource("3_ugu88")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.5, 1, 3)
@@ -1364,7 +1374,7 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.5,
 text = "Kite Slider"
 
 [node name="Screen" parent="ArcadeMachines/KiteSliderArcade3" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_12b7i")
+mesh = SubResource("QuadMesh_rujvm")
 
 [node name="KiteSliderArcade4" parent="ArcadeMachines" unique_id=1950610115 instance=ExtResource("3_ugu88")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.5, 1, 1)
@@ -1373,32 +1383,34 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.5,
 text = "Kite Slider"
 
 [node name="Screen" parent="ArcadeMachines/KiteSliderArcade4" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_hsin2")
+mesh = SubResource("QuadMesh_wxpa3")
 
 [node name="GTA67Arcade3" parent="ArcadeMachines" unique_id=478895337 instance=ExtResource("3_ugu88")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.5, 1, 4)
+gameLink = "https://www.youtube.com/watch?v=DLzxrzFCyOs"
 
 [node name="Label3D" parent="ArcadeMachines/GTA67Arcade3/Box" parent_id_path=PackedInt32Array(478895337, 1591399288) index="2" unique_id=1377765148]
 text = "GTA 6.7"
 
 [node name="Screen" parent="ArcadeMachines/GTA67Arcade3" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_sbavx")
+mesh = SubResource("QuadMesh_c887a")
 
 [node name="GTA67Arcade4" parent="ArcadeMachines" unique_id=1902653385 instance=ExtResource("3_ugu88")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.5, 1, 0)
+gameLink = "https://www.youtube.com/watch?v=DLzxrzFCyOs"
 
 [node name="Label3D" parent="ArcadeMachines/GTA67Arcade4/Box" parent_id_path=PackedInt32Array(1902653385, 1591399288) index="2" unique_id=1377765148]
 text = "GTA 6.7"
 
 [node name="Screen" parent="ArcadeMachines/GTA67Arcade4" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_uihpd")
+mesh = SubResource("QuadMesh_fpuch")
 
 [node name="BallerArcade5" parent="ArcadeMachines" unique_id=1856250633 node_paths=PackedStringArray("arcadeSubviewport") instance=ExtResource("3_ugu88")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -3.5, 1, 0)
 arcadeSubviewport = NodePath("Screen/BallerGame")
 
 [node name="Screen" parent="ArcadeMachines/BallerArcade5" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_2fybh")
+mesh = SubResource("QuadMesh_5b287")
 
 [node name="BallerGame" parent="ArcadeMachines/BallerArcade5/Screen" index="0" unique_id=1059793263 instance=ExtResource("4_5qidj")]
 
@@ -1407,7 +1419,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.5
 arcadeSubviewport = NodePath("Screen/BallerGame")
 
 [node name="Screen" parent="ArcadeMachines/BallerArcade6" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_34sy4")
+mesh = SubResource("QuadMesh_32var")
 
 [node name="BallerGame" parent="ArcadeMachines/BallerArcade6/Screen" index="0" unique_id=1413737421 instance=ExtResource("4_5qidj")]
 
@@ -1419,7 +1431,7 @@ gameLink = "https://store.steampowered.com/app/4765130/Bullet_Waste_The_Wastewal
 text = "Bulech"
 
 [node name="Screen" parent="ArcadeMachines/BluechArcade5" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_24x2g")
+mesh = SubResource("QuadMesh_evsc3")
 
 [node name="BluechArcade6" parent="ArcadeMachines" unique_id=1595371565 instance=ExtResource("3_ugu88")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.5, 1, 3)
@@ -1429,7 +1441,7 @@ gameLink = "https://store.steampowered.com/app/4765130/Bullet_Waste_The_Wastewal
 text = "Bulech"
 
 [node name="Screen" parent="ArcadeMachines/BluechArcade6" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_r08k0")
+mesh = SubResource("QuadMesh_q4tlo")
 
 [node name="PayoutArcade5" parent="ArcadeMachines" unique_id=501785920 instance=ExtResource("3_ugu88")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -3.5, 1, 2)
@@ -1439,7 +1451,7 @@ gameLink = "https://store.steampowered.com/app/3551680/Payout_Shop_Simulator/"
 text = "Payout"
 
 [node name="Screen" parent="ArcadeMachines/PayoutArcade5" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_y3a7q")
+mesh = SubResource("QuadMesh_b43h2")
 
 [node name="PayoutArcade6" parent="ArcadeMachines" unique_id=1042782905 instance=ExtResource("3_ugu88")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.5, 1, 2)
@@ -1449,7 +1461,7 @@ gameLink = "https://store.steampowered.com/app/3551680/Payout_Shop_Simulator/"
 text = "Payout"
 
 [node name="Screen" parent="ArcadeMachines/PayoutArcade6" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_rrxvl")
+mesh = SubResource("QuadMesh_yv0ww")
 
 [node name="KiteSliderArcade5" parent="ArcadeMachines" unique_id=120158228 instance=ExtResource("3_ugu88")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -3.5, 1, 3)
@@ -1458,7 +1470,7 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -3.5
 text = "Kite Slider"
 
 [node name="Screen" parent="ArcadeMachines/KiteSliderArcade5" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_3k6t7")
+mesh = SubResource("QuadMesh_2t1um")
 
 [node name="KiteSliderArcade6" parent="ArcadeMachines" unique_id=1488413640 instance=ExtResource("3_ugu88")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.5, 1, 1)
@@ -1467,25 +1479,27 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.5
 text = "Kite Slider"
 
 [node name="Screen" parent="ArcadeMachines/KiteSliderArcade6" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_slqnt")
+mesh = SubResource("QuadMesh_4cq0a")
 
 [node name="GTA67Arcade5" parent="ArcadeMachines" unique_id=1426786247 instance=ExtResource("3_ugu88")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -3.5, 1, 4)
+gameLink = "https://www.youtube.com/watch?v=DLzxrzFCyOs"
 
 [node name="Label3D" parent="ArcadeMachines/GTA67Arcade5/Box" parent_id_path=PackedInt32Array(1426786247, 1591399288) index="2" unique_id=1377765148]
 text = "GTA 6.7"
 
 [node name="Screen" parent="ArcadeMachines/GTA67Arcade5" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_dlfae")
+mesh = SubResource("QuadMesh_bwfy0")
 
 [node name="GTA67Arcade6" parent="ArcadeMachines" unique_id=1789417713 instance=ExtResource("3_ugu88")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.5, 1, 0)
+gameLink = "https://www.youtube.com/watch?v=DLzxrzFCyOs"
 
 [node name="Label3D" parent="ArcadeMachines/GTA67Arcade6/Box" parent_id_path=PackedInt32Array(1789417713, 1591399288) index="2" unique_id=1377765148]
 text = "GTA 6.7"
 
 [node name="Screen" parent="ArcadeMachines/GTA67Arcade6" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_37c3x")
+mesh = SubResource("QuadMesh_x46nr")
 
 [node name="Sidewalk" type="StaticBody3D" parent="." unique_id=1990940162]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)

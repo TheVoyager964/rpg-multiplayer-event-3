@@ -2,7 +2,10 @@ class_name Player
 extends CharacterBody3D
 
 const TOKEN_HUD_SCENE: PackedScene = preload("res://UI/token_hud.tscn")
+const SNOW_COUNT_SCENE: PackedScene = preload("res://UI/snow_count.tscn")
+const Projectile: PackedScene = preload("res://Scenes/Baller/projectile.tscn")
 
+const projectilce_speed = 10.0
 const SPEED = 5.0
 const JUMP_VELOCITY = 4.5
 var gravity:Vector3 = Vector3(0,-12,0)
@@ -20,6 +23,7 @@ var _snow_click_requested: bool = false
 
 func _ready() -> void:
 	add_child(TOKEN_HUD_SCENE.instantiate())
+	add_child(SNOW_COUNT_SCENE.instantiate())
 	interactRaycast.collide_with_areas = true
 	interactRaycast.add_exception(self)
 	interactLabel.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
@@ -34,11 +38,31 @@ func _unhandled_input(event):
 		head.rotate_y(-event.relative.x * SENSITIVITY * 0.01)
 		cameraHolder.rotate_x(-event.relative.y * SENSITIVITY * 0.01)
 		cameraHolder.rotation.x = clamp(cameraHolder.rotation.x, deg_to_rad(-60), deg_to_rad(75))
-
+func make_snowball():
+	if SnowballManager.try_make_snowball():
+		var projectile_new = Projectile.instantiate()
+		%SnowballContainer.add_child(projectile_new)
+		
+	
+	
+func shoot_snowball():
+	if SnowballManager.try_throw_snowball():
+		var projectile_new = %SnowballContainer.get_child(0)
+		%SnowballContainer.remove_child(projectile_new)
+		get_parent().add_child(projectile_new) 
+		projectile_new.global_transform = %SnowballContainer.global_transform
+		projectile_new.linear_velocity = projectilce_speed * ( -%SnowballContainer.global_transform.basis.z )
+		get_parent().add_child(projectile_new)
+		projectile_new.setup(self)
+		
+	
 func _physics_process(delta: float) -> void:
 	move(delta)
 	checkInteracting(delta)
-	
+	#@igorekkedziorek: próbowałem robić śnieżki, nie wyszło :(
+	#check_shooting()
+
+
 func move(delta: float):
 	# Add the gravity.
 	if not is_on_floor():
@@ -95,3 +119,9 @@ func checkInteracting(delta: float):
 
 func _can_clean_snow() -> bool:
 	return Input.mouse_mode == Input.MOUSE_MODE_CAPTURED
+	
+func check_shooting():
+	if Input.is_action_just_pressed("make_snowball"):
+		make_snowball()
+	elif Input.is_action_just_pressed("shoot"):
+		shoot_snowball()
