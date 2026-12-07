@@ -4,7 +4,12 @@ extends RigidBody3D
 @export var player_timer:Timer
 @export var player_first_timer:Timer
 @export var ball_col:Area3D
+
+@export var weldable: bool = true
+var fragile: bool = false
+
 @onready var sfx_ball_weld: AudioStreamPlayer = $SFX_ball_weld
+
 var player:Node3D = null
 var fired:bool = false
 # Called when the node enters the scene tree for the first time.
@@ -43,6 +48,8 @@ func _re_add_collisions():
 
 # połączenie kul
 func _weld_balls(body:Node3D):
+	if !weldable:
+		return
 	if body is RigidBody3D and body != self:
 		if body.physics_material_override == null:
 			var dir:Vector3 = self.global_position.direction_to(body.global_position)
@@ -65,3 +72,10 @@ func _weld_balls(body:Node3D):
 				joint_new.node_b = joint_new.get_path_to(body)
 		
 		
+
+
+func _on_ball_collision_area_entered(area: Area3D) -> void:
+	if fragile and area != player:
+		queue_free()
+	else:
+		print(area)

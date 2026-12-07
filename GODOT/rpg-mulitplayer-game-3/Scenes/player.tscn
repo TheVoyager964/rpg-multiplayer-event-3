@@ -35,6 +35,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
 target_position = Vector3(0, 0, -3)
 hit_back_faces = false
 
+[node name="SnowballContainer" type="Node3D" parent="Head/CameraHolder/Camera3D" unique_id=386218181]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5002507, -0.29433298, -1.0298929)
+
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1925956321]
 
 [node name="Control" type="Control" parent="CanvasLayer" unique_id=1381679210]
